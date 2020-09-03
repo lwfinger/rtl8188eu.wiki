@@ -67,4 +67,4 @@ wpa_group_rekey=86400
 
 ################################
 
-Thank you Iwfinger for your hard work!
+Thank you Iwfinger for your time and work!
