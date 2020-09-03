@@ -133,7 +133,7 @@ This is the content of "/usr/local/bin/hostapd.sh"
         /sbin/modprobe lib80211
         /sbin/modprobe cfg80211
         /usr/local/bin/hostapd -B /usr/local/etc/hostapd.conf >/dev/null 2>&1
-        /usr/sbin/service dnsmasq restart
+        /usr/sbin/service dnsmasq restart >/dev/null 2>&1
         echo 1 > /proc/sys/net/ipv4/ip_forward
         /sbin/iptables -t nat -A POSTROUTING -s 192.168.0.0/24 -o eth0 -j MASQUERADE
 
