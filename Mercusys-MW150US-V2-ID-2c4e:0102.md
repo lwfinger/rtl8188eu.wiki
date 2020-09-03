@@ -20,18 +20,18 @@ In VirtualBox as root, delete content of "/etc/apt/sources.list" and add the fol
 ################################
 
 
-        deb http://old-releases.ubuntu.com/ubuntu/ oneiric main
-        deb-src http://old-releases.ubuntu.com/ubuntu/ oneiric main
-        deb http://old-releases.ubuntu.com/ubuntu/ oneiric-updates main
-        deb-src http://old-releases.ubuntu.com/ubuntu/ oneiric-updates main
-        deb http://old-releases.ubuntu.com/ubuntu/ oneiric universe
-        deb-src http://old-releases.ubuntu.com/ubuntu/ oneiric universe
-        deb http://old-releases.ubuntu.com/ubuntu/ oneiric-updates universe
-        deb-src http://old-releases.ubuntu.com/ubuntu/ oneiric-updates universe
-        deb http://old-releases.ubuntu.com/ubuntu oneiric-security main
-        deb-src http://old-releases.ubuntu.com/ubuntu oneiric-security main
-        deb http://old-releases.ubuntu.com/ubuntu oneiric-security universe
-        deb-src http://old-releases.ubuntu.com/ubuntu oneiric-security universe
+        deb http://old-releases.ubuntu.com/ubuntu/ raring main
+        deb-src http://old-releases.ubuntu.com/ubuntu/ raring main
+        deb http://old-releases.ubuntu.com/ubuntu/ raring-updates main
+        deb-src http://old-releases.ubuntu.com/ubuntu/ raring-updates main
+        deb http://old-releases.ubuntu.com/ubuntu/ raring universe
+        deb-src http://old-releases.ubuntu.com/ubuntu/ raring universe
+        deb http://old-releases.ubuntu.com/ubuntu/ raring-updates universe
+        deb-src http://old-releases.ubuntu.com/ubuntu/ raring-updates universe
+        deb http://old-releases.ubuntu.com/ubuntu raring-security main
+        deb-src http://old-releases.ubuntu.com/ubuntu raring-security main
+        deb http://old-releases.ubuntu.com/ubuntu raring-security universe
+        deb-src http://old-releases.ubuntu.com/ubuntu raring-security universe
 
 ################################
 
@@ -179,6 +179,14 @@ In this case just add Google DNS servers in VirtualBox AP VM.
         echo "nameserver 8.8.8.8 8.8.4.4" > /etc/resolv.conf
 
 Now reboot your VirtualBox VM and you should see a Wifi AP in your phone called "rtwap"
+
+My AP VM RAM usage:
+
+        root@hotspot ~ # free -m
+             total       used       free     shared    buffers     cached
+        Mem:           116         69         46          0         13         31
+        -/+ buffers/cache:         23         92
+        Swap:          475          0        475
 
 Have fun!
 
