@@ -89,19 +89,21 @@ Edit "/etc/network/interfaces" and configure wlan0
 
 ################################
 
-auto lo
 
-iface lo inet loopback
+        auto lo
 
-
-auto eth0
-
-iface eth0 inet dhcp
+        iface lo inet loopback
 
 
-auto wlan0
 
-iface wlan0 inet static
+        auto eth0
+
+        iface eth0 inet dhcp
+
+
+        auto wlan0
+
+        iface wlan0 inet static
 
         address 192.168.0.1
 
@@ -121,98 +123,100 @@ Create "/usr/local/etc/hostapd.conf" with the following content.
 
 ################################
 
-interface=wlan0
+        interface=wlan0
 
-ctrl_interface=/var/run/hostapd
+        ctrl_interface=/var/run/hostapd
 
-ssid=rtwap
+        ssid=rtwap
 
-channel=10
+        channel=10
 
-wpa=1
+        wpa=1
 
-wpa_passphrase=76543210
+        wpa_passphrase=76543210
 
-uuid=12345678-9abc-def0-1234-56789abcdef0
+        uuid=12345678-9abc-def0-1234-56789abcdef0
 
-device_name=RTL8188EU
+        device_name=RTL8188EU
 
-manufacturer=Realtek
+        manufacturer=Realtek
 
-model_name=RTW_SOFTAP
+        model_name=RTW_SOFTAP
 
-model_number=WLAN_CU
+        model_number=WLAN_CU
 
-serial_number=12345
+        serial_number=12345
 
-device_type=6-0050F204-1
+        device_type=6-0050F204-1
 
-os_version=01020300
+        os_version=01020300
 
-config_methods=label display push_button keypad
+        config_methods=label display push_button keypad
 
-driver=rtl871xdrv
+        driver=rtl871xdrv
 
-beacon_int=100
+        beacon_int=100
 
-hw_mode=g
+        hw_mode=g
 
-ieee80211n=1
+        ieee80211n=1
 
-wme_enabled=1
+        wme_enabled=1
 
-ht_capab=[SHORT-GI-20][SHORT-GI-40]
+        ht_capab=[SHORT-GI-20][SHORT-GI-40]
 
-wpa_key_mgmt=WPA-PSK
+        wpa_key_mgmt=WPA-PSK
 
-wpa_pairwise=CCMP
+        wpa_pairwise=CCMP
 
-max_num_sta=8
+        max_num_sta=8
 
-wpa_group_rekey=86400
+        wpa_group_rekey=86400
 
 ################################
 
 Create the script that does the magic when your VirtualBox VM starts.
 
-touch /usr/local/bin/hostapd.sh && chmod +x /usr/local/bin/hostapd.sh
+        touch /usr/local/bin/hostapd.sh && chmod +x /usr/local/bin/hostapd.sh
 
 This is the content of "/usr/local/bin/hostapd.sh"
 
 ################################
 
-#!/bin/bash
 
-/sbin/modprobe lib80211
+         #!/bin/bash
 
-/sbin/modprobe cfg80211
+        /sbin/modprobe lib80211
 
-/usr/local/bin/hostapd -B /usr/local/etc/hostapd.conf >/dev/null 2>&1
+        /sbin/modprobe cfg80211
 
-/usr/sbin/service dnsmasq restart
+        /usr/local/bin/hostapd -B /usr/local/etc/hostapd.conf >/dev/null 2>&1
 
-echo 1 > /proc/sys/net/ipv4/ip_forward
+        /usr/sbin/service dnsmasq restart
 
-/sbin/iptables -t nat -A POSTROUTING -s 192.168.0.0/24 -o eth0 -j MASQUERADE
+        echo 1 > /proc/sys/net/ipv4/ip_forward
+
+        /sbin/iptables -t nat -A POSTROUTING -s 192.168.0.0/24 -o eth0 -j MASQUERADE
 
 ################################
 
 Configure "dnsmasq"
 
-touch /etc/dnsmasq.d/wlan0.conf
+        touch /etc/dnsmasq.d/wlan0.conf
 
 Content of "/etc/dnsmasq.d/wlan0.conf"
 
 ################################
 
-interface=wlan0
-domain=wlan0.local
-dhcp-range=192.168.0.50,192.168.0.150,12h
-dhcp-option=option:router,192.168.0.1
-dhcp-option=option:ntp-server,192.168.0.1
-# funny to see in /var/log/syslog what my phone is doing :)
-log-queries
-log-dhcp
+
+        interface=wlan0
+        domain=wlan0.local
+        dhcp-range=192.168.0.50,192.168.0.150,12h
+        dhcp-option=option:router,192.168.0.1
+        dhcp-option=option:ntp-server,192.168.0.1
+        # funny to see in /var/log/syslog what my phone is doing :)
+        log-queries
+        log-dhcp
 
 ################################
 
