@@ -8,7 +8,11 @@ Note that i use Iwfinger's hostapd that is included in the driver.
 
 I needed a low RAM i386 Kernel, this way i could run the whole VM with 128MB RAM as a AP on my laptop in VirtualBox.
 
-I tried first 5 and 4 branch kernels and could only connect if WPA was disabled. So not an option for me.
+I tried first 5 and 4 branch amd64 kernels and could only connect if WPA was disabled. 
+
+So not an option for me.
+
+Kernel 3.2 i386 crashed after connecting and transmitting data from my phone.
 
 How to:
 
