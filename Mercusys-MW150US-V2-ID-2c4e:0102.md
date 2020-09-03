@@ -58,8 +58,11 @@ Plugin your MW150US and attach it VirtualBox to the VM.
 Check in VirtualBox how the Wlan interface is named.
 
 Run
+
         ip a
-Or 
+
+Or
+
         iwconfig
 
 My interface is "wlan0"
