@@ -57,10 +57,12 @@ Check in VirtualBox how the Wlan interface is named.
 
 Run
 
+        modprobe 8188eu
         ip a
 
 Or
 
+        modprobe 8188eu
         iwconfig
 
 My interface is "wlan0"
