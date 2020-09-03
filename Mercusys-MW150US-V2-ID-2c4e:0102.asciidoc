@@ -8,9 +8,7 @@ The driver version that i cloned from Iwfinger's repo is: v4.1.4_6773.20130222
 
 Note that i use Iwfinger's hostapd that is included in the driver.
 
-I needed a low RAM i386 Kernel for VirtualBox.
-
-I use this setup to connect and route all traffic of my unrootable mobile phone through a VPN tunnel to my VPS.
+I needed a low RAM i386 Kernel, this way i could run the whole VM with 128MB RAM as an AP on my computer in VirtualBox.
 
 This is my hostapd.conf
 
