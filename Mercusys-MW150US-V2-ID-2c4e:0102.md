@@ -1,5 +1,3 @@
-Mercusys MW150US V2
-
 After some trial and error my Mercusys MW150US V2 is working in a stable setup in AP mode with Kernel 3.8.0-19-generic i386.
 
 Ubuntu 13.04 (GNU/Linux 3.8.0-19-generic i686) running in VirtualBox with 128MB RAM.
@@ -8,7 +6,7 @@ The driver version that i cloned from Iwfinger's repo is: v4.1.4_6773.20130222
 
 Note that i use Iwfinger's hostapd that is included in the driver.
 
-I needed a low RAM i386 Kernel, this way i could run the whole VM with 128MB RAM as a AP on my computer in VirtualBox.
+I needed a low RAM i386 Kernel, this way i could run the whole VM with 128MB RAM as a AP on my laptop in VirtualBox.
 
 How to:
 
