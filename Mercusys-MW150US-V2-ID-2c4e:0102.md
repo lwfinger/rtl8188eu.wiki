@@ -166,7 +166,7 @@ add DNS server,
 
         echo "nameserver 192.168.89.1" > /etc/resolv.conf
 
-Note the i have LXC containers on my system doing proxy, socks, VPN, DNS ... so my DNS server is 192.168.89.1
+Note that i have LXC containers on my system doing proxy, socks, VPN, DNS ... so my DNS server is 192.168.89.1
 
 I have bridged my laptop, LXC containers and VirtualBox using a 192.168.89.0/24 subnet.
 
