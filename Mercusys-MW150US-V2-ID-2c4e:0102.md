@@ -49,7 +49,7 @@ In VirtualBox as root, delete content of "/etc/apt/sources.list" and add the fol
 On my host system (my laptop) i had to blacklist the Linux staging driver,
 
         rmmod r8188eu
-        echo "blacklist r8188eu" > /etc/modprobe.d/50-blacklist-8188eu.conf
+        echo "blacklist r8188eu" > /etc/modprobe.d/50-blacklist-r8188eu.conf
 
 Plugin your MW150US and attach it VirtualBox to the VM.
 
