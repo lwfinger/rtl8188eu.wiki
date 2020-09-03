@@ -66,9 +66,6 @@ wpa_group_rekey=86400
 
 ################################
 
-Thank you Iwfinger for your time and work!
-
-
 How to:
 
 Get the Ubuntu iso from here
@@ -76,7 +73,7 @@ http://old-releases.ubuntu.com/releases/13.04/ubuntu-13.04-server-i386.iso
 
 Install minimal headless system in VirtualBox.
 
-Delete content of "/etc/apt/sources.list" and add the following:
+In VirtualBox as root, delete content of "/etc/apt/sources.list" and add the following:
 
 ################################
 
@@ -250,3 +247,6 @@ Have fun!
 Deshalb koennen Pinguine nicht fliegen.
 
 Was nicht fliegt kann nicht abstuerzen!
+
+
+Thank you Iwfinger for your time and work!
