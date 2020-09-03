@@ -8,6 +8,8 @@ Note that i use Iwfinger's hostapd that is included in the driver.
 
 I needed a low RAM i386 Kernel, this way i could run the whole VM with 128MB RAM as a AP on my laptop in VirtualBox.
 
+I tried first 5 and 4 branch kernels and could only connect if WPA was disabled. So not an option for me.
+
 How to:
 
 Get the Ubuntu iso from here
@@ -172,9 +174,7 @@ I have bridged my laptop, LXC containers and VirtualBox using a 192.168.89.0/24 
 
 If you just want to provide Internet access with VirtualBox and the Wifi stick then no bridging is needed.
 
-When you create the VirtualBox VM the default network setting is NAT so your VM will have Internet accesss through your
-
-hosts system (laptop).
+When you create the VirtualBox VM the default network setting is NAT so your VM will have Internet accesss through your hosts system (laptop).
 
 In this case just add Google DNS servers in VirtualBox AP VM.
 
