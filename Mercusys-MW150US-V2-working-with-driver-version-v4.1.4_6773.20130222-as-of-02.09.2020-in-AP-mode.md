@@ -12,7 +12,7 @@ through a VPN tunnel to my VPS.
 
 This is my hostapd.conf
 
-`interface=wlan0
+interface=wlan0
 ctrl_interface=/var/run/hostapd
 ssid=rtwap
 channel=10
@@ -36,6 +36,6 @@ ht_capab=[SHORT-GI-20][SHORT-GI-40]
 wpa_key_mgmt=WPA-PSK
 wpa_pairwise=CCMP
 max_num_sta=8
-wpa_group_rekey=86400`
+wpa_group_rekey=86400
 
 Thank you Iwfinger for your hard work!
