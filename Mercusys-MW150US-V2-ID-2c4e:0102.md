@@ -4,15 +4,27 @@ Ubuntu 13.04 (GNU/Linux 3.8.0-19-generic i686) running in VirtualBox with 128MB 
 
 The driver version that i cloned from Iwfinger's repo is: v4.1.4_6773.20130222
 
-Note that i use Iwfinger's hostapd that is included in the driver.
+Note that i used Iwfinger's hostapd version 0.8 that is included in the repository.
 
-I needed a low RAM i386 Kernel, this way i could run the whole VM with 128MB RAM as a AP on my laptop in VirtualBox.
+It worked but i had sometimes delays with connecting to the AP.
 
-I tried first 5 and 4 branch amd64 kernels and could only connect if WPA was disabled. 
+I was getting several entries in syslog from hostapd
 
-So not an option for me.
+        WPA: received EAPOL-Key 2/4 Pairwise with unexpected replay counter
 
-Kernel 3.2 i386 crashed after connecting and transmitting data from my phone.
+And the phone toke multiple reconnection attemps to connect again.
+
+Also only WPA-PSK was available with hostapd 0.8.
+
+I switched to hostapd version 2.6 and a patch for rtl871xdrv driver support.
+
+Thanks to pritambaral and his patch from here
+
+        https://github.com/pritambaral/hostapd-rtl871xdrv
+
+In this how to i used the driver and hostapd from Iwfingers repo.
+
+So only WPA-PSK is available and connecting is delayed some times but working stable so far.
 
 How to:
 
