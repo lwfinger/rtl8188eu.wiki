@@ -211,9 +211,14 @@ You can also download my VirtualBox image so you just have to plugin your mw150u
         ftp://pubftp.dyndns.org/ftp/Mw150usV2.tgz
 
 SSID: MW150US
+
 Wifi password: 87654321
+
 Login: root
+
 Password: Mw150usV2
+
+AP IP from Wifi network: 192.168.0.1
 
 Have fun!
 
