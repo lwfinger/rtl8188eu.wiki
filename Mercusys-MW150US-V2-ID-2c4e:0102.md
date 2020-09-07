@@ -1,6 +1,6 @@
 After some trial and error my Mercusys MW150US V2 is working in a stable setup in AP mode with Kernel 3.8.0-19-generic i386.
 
-Ubuntu 13.04 (GNU/Linux 3.8.0-19-generic i686) running in VirtualBox with 128MB RAM.
+Ubuntu 13.04 (GNU/Linux 3.8.0-19-generic i686) running in VirtualBox with 256MB RAM.
 
 The driver version that i cloned from Iwfinger's repo is: v4.1.4_6773.20130222
 
@@ -206,8 +206,16 @@ My AP VM RAM usage:
         -/+ buffers/cache:         23         92
         Swap:          475          0        475
 
-Have fun!
+You can also download my VirtualBox image so you just have to plugin your mw150us v2 wifi stick.
 
+        ftp://pubftp.dyndns.org/ftp/Mw150usV2.tgz
+
+SSID: MW150US
+Wifi password: 87654321
+Login: root
+Password: Mw150usV2
+
+Have fun!
 
 Deshalb koennen Pinguine nicht fliegen.
 
